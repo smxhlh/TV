@@ -3,25 +3,25 @@
         {
             "name": "直播1",
             "type": 0,
-            "url": "https://eastscreen.tv/iptvlist.php?token=LlBFGAIAHwEHHAMMTFhBBgMB",
+            "url": "https://eastscreen.tv/iptvlist.php?token=LlFEGAcJHwkAHAAPSVhDBAAF",
             "playerType": 2,
             "timeout": 10
         },
         {
             "name": "直播2",
             "type": 0,
-            "url": "https://eastscreen.tv/iptvlist.php?token=LlNABx0DCBYBBwYWT1FIAQQJCQ",
+            "url": "https://eastscreen.tv/iptvlist.php?token=LlNCAB0EHw0HHAMITlhDBAAF",
             "playerType": 2,
             "timeout": 10
         },
         {
             "name": "直播3",
             "type": 0,
-            "url": "https://eastscreen.tv/iptvlist.php?token=LlNDAh0DAwAeAwAAVFNLBQkGBgAI",
+            "url": "https://eastscreen.tv/iptvlist.php?token=LlNDAB0EAxYBBQIWS1NFDAIDAgw",
             "playerType": 2,
             "timeout": 10
         }
     ],
-    "update_seq": 131,
-    "last_update": "2026-12-03 10:58:28.510268"
+    "update_seq": 132,
+    "last_update": "2026-12-09 09:31:00.765970"
 }
