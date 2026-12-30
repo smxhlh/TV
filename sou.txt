@@ -1,71 +1,74 @@
 央视频道,#genre#
-CCTV-4 America,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-CCTV10,http://119.166.53.110:85/tsfile/live/00010_1.m3u8?authid=0&key=txiptv&playlive=1
-CCTV13,http://119.166.53.110:85/tsfile/live/00013_1.m3u8?authid=0&key=txiptv&playlive=1
-CCTV14,http://119.166.53.110:85/tsfile/live/00014_1.m3u8?authid=0&key=txiptv&playlive=1
-QTV-4,http://119.166.53.110:85/tsfile/live/1004_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV1,http://111.59.24.227:8181/tsfile/live/00001_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
+CCTV7,http://111.59.24.227:8181/tsfile/live/00007_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV8,http://111.59.24.227:8181/tsfile/live/00008_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV10,http://111.59.24.227:8181/tsfile/live/00010_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV11,http://111.59.24.227:8181/tsfile/live/00011_1.m3u8?authid=0&key=txiptv&playlive=1
+CCTV16,http://111.59.24.227:8181/tsfile/live/00016_1.m3u8?authid=0&key=txiptv&playlive=1
+Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+电影频道,#genre#
+电影八点档,http://live.metshop.top/huya/880261?cdn=alicdn
 卫视频道,#genre#
-东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-广东卫视,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-东南卫视,http://125.43.249.76:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-山东卫视,http://125.43.249.76:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://125.43.249.76:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 其他频道,#genre#
-天龙八部,https://live.metshop.top/yy/1351814644
-野蛮亲家,https://live.metshop.top/huya/23863796
-四川科教,http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
-福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-兵团八师石河子新闻综合,http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+灌篮高手,https://live.metshop.top/yy/1382735626
+东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-剑阁综合,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8
-南宁都市生活,http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
 嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
+夹江新闻综合,http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 常熟民生,http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
-广元公共,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8
-广元综合,https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
-绍兴公共,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
-湖州文化娱乐,http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
-湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
-荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-镇江二套社会民生,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+旺苍新闻综合,http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
+白银综合,http://play.kankanlive.com/live/1720408089419110.m3u8
+番禺综合,http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
+绍兴电视台公共,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+铜梁综合,http://183.64.174.171:40123/ch1.m3u8?zzhongqd
+黑龙江文体,https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
 黑龙江都市,https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
-笑看风云,https://live.metshop.top/huya/29465858
 金鹰卡通,http://125.43.249.76:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
-BRTV Kaku Childrens Channel (1080p),http://221.120.140.115:8000/play/a01f
-Celestial Movies (576i),http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
-Chine Merveille (1080p),https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+广州综合,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+泸县新闻综合,http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+Ando TV (1080p),http://play.kankanlive.com/live/1711956137852982.m3u8
+Beijing Satellite TV HD (2160p),http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
+BSTV (Hong Kong) (576p),http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
+Beijing Satellite TV [Not 24/7],http://ivi.bupt.edu.cn/hls/btv1.m3u8
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+Channel 8 (Singapore) (720p),https://cdn.qd.je/163189/ch8
+CETV-2 (576p),http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
+CTS News [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8
+Chuzhou Science & Education Channel (400p),http://live.cztv.cc:85/live/sjpd.m3u8
 DAAI TV,https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
-Chuzhou Public Channel (400p),http://live.cztv.cc:85/live/ggpd.m3u8
-Chuzhou News Channel (1080p),http://live.cztv.cc:85/live/xwpd.m3u8
-CTi Variety (720p),http://23.237.10.66:16372
+EBC Financial News (1080p) [Not 24/7],http://seb.sason.top/sc/dscjxw_fhd.m3u8
 FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
-God Stands TV Chinese,https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
-Discovery Channel Southeast Asia (720p),http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+FTV Taiwan (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=tw
+CTi Variety (720p),http://23.237.10.66:16372
 Guangdong TV America,https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
-High Channel TV (1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
-Jiangsu Educational Channel (576p),http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8
+Fengshang Shopping Channel (1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
+Fujian Children's Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+God Stands TV Chinese,https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
+Hezheng TV,http://117.156.28.119/270000001111/1110000149/index.m3u8
+Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+Jilin Lifestyle Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 Jiangsu Movie Channel (576p),http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8
-Jilin Rural Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
-Jilin Movie Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+Jiangsu Public & News Channel (576p),http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG
 Jiangsu Variety Channel (576p) [Not 24/7],http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
-Liangshan TV [Not 24/7],http://118.122.2.29:9999/hls/47/index.m3u8
-Mei Ah Movie Channel (1080p),http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
-Ningxia Satellite Channel (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
-Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
-QTV-1,http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1
+Jiuquan TV News Comprehensive Channel (576p),http://117.156.28.119/270000001111/1110000001/index.m3u8
+Luxe TV (1080p),http://103.154.3.101:5001/live/1736.m3u8
+Pingxiang TV News Channel (576p) [Not 24/7],http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
+Nei Monggol TV 2 Mongolian Culture Channel,http://1.24.190.98:10080/hls/40/index.m3u8
+QTV-2,http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
 SET News (1080p) [Geo-blocked],http://seb.sason.top/sc/sllive_fhd.m3u8
+Qinghai TV (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8
+Shandong TV Agricultural Science Channel (406p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/nkpd.m3u8
 Shandong TV Children's Channel (406p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/sepd.m3u8
-Shandong TV Qilu Channel (1080p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/qlpd.m3u8
-Shandong TV Sports Channel (1080p) [Geo-blocked],http://livealone302.iqilu.com/iqilu/typd.m3u8
-Sichuan TV Women and Children Channel (720p) [Not 24/7],http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8
+QTV-5,http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 TechStorm (720p) [Geo-blocked],https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8
-Sichuan Satellite TV (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8
-Tonghua TV (1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-TVBS News [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8
-WCETV Digital Channel 31.8,https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
-Tianjin TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
-Xiamen Star TV China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
-Yanbian Satellite TV (576p),http://223.110.245.139/PLTV/4/224/3221227008/index.m3u8
+Shandong Satellite TV (720p),http://125.210.152.18:9090/live/SDWSHD_H265.m3u8
+TDM Ou Mun (720p),http://61.244.22.4/ch1/ch1.live/playlist.m3u8
+TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+TDM Entertainment (720p),https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+TDM-Macau Satellite (720p),https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
